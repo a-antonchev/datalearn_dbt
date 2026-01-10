@@ -1,0 +1,21 @@
+repos:
+  - repo: https://github.com/psf/black
+    rev: 24.2.0
+    hooks:
+      - id: black
+        language_version: python3.11
+        args:
+          - --line-length=79
+          - --exclude=/.venv/
+
+  - repo: https://github.com/PyCQA/flake8
+    rev: 7.0.0
+    hooks:
+      - id: flake8
+        args:
+          - --max-line-length=99
+  - repo: https://github.com/tconbeer/sqlfmt
+    rev: v0.21.0
+    hooks:
+      - id: sqlfmt
+        files: ^(models|analyses|tests)/.*.sql$
