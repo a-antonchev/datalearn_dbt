@@ -4,3 +4,4 @@ dbt_packages/
 logs/
 info.md
 code.sql
+.pre-commit-config.yaml
