@@ -1,0 +1,6 @@
+sources:
+  - name: stripe
+    database: datalearn_dbt
+    schema: stripe
+    tables:
+      - name: payment

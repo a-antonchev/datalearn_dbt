@@ -1,0 +1,9 @@
+sources:
+  - name: jaffle_shop
+    database: datalearn_dbt
+    schema: jaffle_shop
+    description: Jaffle Shop
+    loader: Manual
+    tables:
+      - name: customers
+      - name: orders

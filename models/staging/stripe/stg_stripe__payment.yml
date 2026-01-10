@@ -1,0 +1,13 @@
+models:
+  - name: stg_stripe__payment
+    columns:
+      - name: payment_id
+        tests:
+          - unique
+          - not_null
+          - assert_positive_total_for_payments
+      - name: order_id
+      - name: payment_method
+      - name: status
+      - name: amount
+      - name: created_at
